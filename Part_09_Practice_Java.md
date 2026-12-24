@@ -1385,11 +1385,11 @@ public class Main {
 
 ### [ ] Problem 9.51: Vowel Counter [Easy] [Topic: Strings]
 * **Learning Objective**: Scan and analyze characters in strings.
-* **Problem Statement**: Count how many vowels ('a', 'e', 'i', 'o', 'u') are present in a String "example".
-* **Input**: `text = "example"`
+* **Problem Statement**: Count how many vowels ('a', 'e', 'i', 'o', 'u') are present in a String "Bengaluru".
+* **Input**: `text = "Bengaluru"`
 * **Output**:
   ```text
-  Vowels: 2
+  Vowels: 4
   ```
 * **Hint**: Loop through characters using `text.toLowerCase().charAt(i)` and compare against vowels.
 <details>
@@ -1398,7 +1398,7 @@ public class Main {
 ```java
 public class Main {
     public static void main(String[] args) {
-        String text = "example";
+        String text = "Bengaluru";
         int count = 0;
         String clean = text.toLowerCase();
         for (int i = 0; i < clean.length(); i++) {
