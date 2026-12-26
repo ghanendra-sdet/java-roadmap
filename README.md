@@ -355,7 +355,6 @@ Other free, open-source tools built the same way — for real, hands-on practice
 - **Live Demo**: [https://ghanendra-sdet.github.io/java-roadmap/](https://ghanendra-sdet.github.io/java-roadmap/)
 - **GitHub Repository**: [https://github.com/ghanendra-sdet/java-roadmap](https://github.com/ghanendra-sdet/java-roadmap)
 - **Issues & Feedback**: [GitHub Issues](https://github.com/ghanendra-sdet/java-roadmap/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/ghanendra-sdet/java-roadmap/discussions)
 
 ---
 
